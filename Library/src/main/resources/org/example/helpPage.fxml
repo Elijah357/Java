@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.Bloom?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="798.0" prefWidth="1358.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.HelpPageController">
+    <children>
+      <ImageView fx:id="backgroundImageView" fitHeight="1036.0" fitWidth="1815.0" layoutX="-46.0" layoutY="-53.0" opacity="0.68" pickOnBounds="true" preserveRatio="true" />
+        <Label layoutX="43.0" layoutY="34.0" prefHeight="63.0" prefWidth="121.0" text="Bai." textFill="#162f14">
+            <font>
+                <Font name="Clarendon BT Bold" size="44.0" />
+            </font>
+            <effect>
+                <Bloom threshold="0.31" />
+            </effect>
+        </Label>
+        <Button fx:id="Home" layoutX="1085.0" layoutY="13.0" mnemonicParsing="false" onAction="#handleHomeclick" opacity="0.92" style="-fx-background-color: transparent;" text="Home" textFill="#162f14">
+            <font>
+                <Font name="System Bold" size="25.0" />
+            </font>
+        </Button>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="60.0" layoutY="205.0" prefHeight="116.0" prefWidth="1083.0" text="Welcome to the Bai Library Help Center! Here, we aim to make your experience with our online library as smooth as possible. Whether you're new to digital libraries or just need a little assistance, we’re here to help.Welcome to the Bai Library Help Center! Here, we aim to make your experience with our online library as smooth as possible. Whether you're new to digital libraries or just need a little assistance, we’re here to help." textFill="#162f14" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+        </Label>
+        <Label layoutX="57.0" layoutY="149.0" prefHeight="63.0" prefWidth="269.0" text="Bai Library Help Center" textFill="WHITE">
+            <font>
+                <Font name="Calibri Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="65.0" layoutY="286.0" prefHeight="52.0" prefWidth="353.0" text="Frequently Asked Questions:" textFill="WHITE">
+            <font>
+                <Font name="Calibri Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="65.0" layoutY="331.0" prefHeight="85.0" prefWidth="1072.0" text="How do I borrow a book? To borrow, simply browse our collection, select a book, and click &quot;Borrow.&quot; You’ll have instant access to the book if it's available." textFill="#162f14" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="65.0" layoutY="387.0" prefHeight="85.0" prefWidth="1072.0" text="How do I return a book? When you’re finished, go to &quot;Return a Book&quot;and click &quot;Return.&quot; This frees up space for other users and makes it easier to keep track of your collection." textFill="#162f14" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="65.0" layoutY="472.0" prefHeight="43.0" prefWidth="1030.0" text="What if the book I want is checked out? You can join the waitlist. As soon as the book becomes available, you’ll get a notification." textFill="#162f14" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="65.0" layoutY="515.0" prefHeight="85.0" prefWidth="1072.0" text="How can I find specific genres or topics? Use our advanced search feature to filter by genre, author, or subject. You can also explore curated reading lists for recommendations.How can I find specific genres or topics? Use our advanced search feature to filter by genre, author, or subject. You can also explore curated reading lists for recommendations." textFill="#162f14" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+        </Label>
+        <Circle fill="WHITE" layoutX="50.0" layoutY="343.0" radius="7.0" stroke="WHITE" strokeType="INSIDE" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#162f14" height="116.0" layoutX="-5.0" layoutY="689.0" opacity="0.63" stroke="DARKOLIVEGREEN" strokeType="INSIDE" width="1375.0" />
+        <Label layoutX="50.0" layoutY="683.0" prefHeight="54.0" prefWidth="166.0" text="Bai@outlook.com" textFill="CORNSILK">
+            <font>
+                <Font name="Candara Bold" size="18.0" />
+            </font>
+        </Label>
+        <Button fx:id="About" layoutX="1190.0" layoutY="13.0" mnemonicParsing="false" onAction="#handleAboutclick" opacity="0.92" style="-fx-background-color: transparent;" text="About Us" textFill="#162f14">
+            <font>
+                <Font name="System Bold" size="25.0" />
+            </font>
+        </Button>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="65.0" layoutY="610.0" prefHeight="73.0" prefWidth="731.0" text="For further help, feel free to contact us via our support email address or reach out to our live chat support team for immediate assistance. Happy reading!" textFill="#162f14" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+        </Label>
+      <Circle fill="WHITE" layoutX="50.0" layoutY="528.0" radius="7.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fill="WHITE" layoutX="50.0" layoutY="483.0" radius="7.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fill="WHITE" layoutX="51.0" layoutY="399.0" radius="7.0" stroke="WHITE" strokeType="INSIDE" />
+      <Button fx:id="support" layoutX="1207.0" layoutY="693.0" mnemonicParsing="false" onAction="#handleSupportClick" prefHeight="31.0" prefWidth="137.0" style="-fx-background-radius: 15; -fx-background-color: transparent;" text="Contact Us" textFill="WHITE">
+         <font>
+            <Font name="Candara Bold" size="18.0" />
+         </font>
+      </Button>
+    </children>
+</AnchorPane>

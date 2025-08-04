@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.Bloom?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="mainPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="896.0" prefWidth="1550.0" stylesheets="@../../style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.WelcomePageController">
+
+
+
+    <children>
+      <ImageView fx:id="backgroundImageView" fitHeight="963.0" fitWidth="1750.0" layoutX="-1.0" pickOnBounds="true" preserveRatio="true" />
+        <Circle fill="#788659" layoutX="23.0" layoutY="230.0" radius="5.0" stroke="#788659" strokeType="INSIDE" />
+        <Circle fill="#788659" layoutX="23.0" layoutY="366.0" radius="5.0" stroke="#788659" strokeType="INSIDE" />
+        <Button fx:id="explorenowButton" layoutX="30.0" layoutY="436.0" mnemonicParsing="false" onAction="#handleExploreNowButtonClick" opacity="0.65" prefHeight="59.0" prefWidth="268.0" style="-fx-background-color: #788659; -fx-background-radius: 8;" text="Explore Now" textFill="WHITE">
+            <font>
+                <Font name="Cambria Bold" size="32.0" />
+            </font>
+        </Button>
+        <Label layoutX="18.0" opacity="0.76" prefHeight="63.0" prefWidth="121.0" text="Bai." textFill="#788659">
+            <font>
+                <Font name="Clarendon BT Bold" size="44.0" />
+            </font>
+            <effect>
+                <Bloom threshold="0.31" />
+            </effect>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="35.0" layoutY="106.0" prefHeight="109.0" prefWidth="453.0" text="Welcome to your Online library........." textFill="#788659" wrapText="true">
+            <font>
+                <Font name="Comic Sans MS" size="37.0" />
+            </font>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="33.0" layoutY="208.0" prefHeight="151.0" prefWidth="408.0" text="Explore our vast collection of books, articles and more" textFill="#788659" wrapText="true">
+            <font>
+                <Font name="Cambria Bold" size="35.0" />
+            </font>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="30.0" layoutY="343.0" prefHeight="100.0" prefWidth="413.0" text="Find inspiration and knowledge here." textFill="#788659" wrapText="true">
+            <font>
+                <Font name="Cambria Bold" size="35.0" />
+            </font>
+        </Label>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#eedc82" height="142.0" layoutY="691.0" opacity="0.85" stroke="#eedc82" strokeType="INSIDE" width="1550.0" />
+        <Label layoutX="28.0" layoutY="688.0" prefHeight="54.0" prefWidth="157.0" text="Bai@outlook.com" textFill="#f5ecdb">
+            <font>
+                <Font name="Candara Bold" size="18.0" />
+            </font>
+        </Label>
+        <Button fx:id="Help" layoutX="1261.0" layoutY="-1.0" mnemonicParsing="false" onAction="#handleHelpclick" style="-fx-background-color: transparent;" text="Help" textFill="#788659">
+            <font>
+                <Font name="System Bold" size="25.0" />
+            </font>
+        </Button>
+        <Button fx:id="About" layoutX="1110.0" layoutY="-1.0" mnemonicParsing="false" onAction="#handleAboutclick" style="-fx-background-color: transparent;" text="About Us" textFill="#788659">
+            <font>
+                <Font name="System Bold" size="25.0" />
+            </font>
+        </Button>
+      <Button fx:id="support" layoutX="1214.0" layoutY="695.0" mnemonicParsing="false" onAction="#handleSupportClick" prefHeight="31.0" prefWidth="137.0" style="-fx-background-color: #f5ecdb; -fx-background-radius: 15;" text="Contact Us" textFill="#ddb770">
+         <font>
+            <Font name="Candara Bold" size="18.0" />
+         </font>
+      </Button>
+    </children>
+</AnchorPane>

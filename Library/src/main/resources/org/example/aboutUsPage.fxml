@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.Bloom?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="820.0" prefWidth="1402.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.AboutUsController">
+    <children>
+      <ImageView fx:id="backgroundImageView" fitHeight="3024.0" fitWidth="3846.0" layoutX="-20.0" layoutY="-616.0" pickOnBounds="true" preserveRatio="true" />
+        <Label layoutX="39.0" layoutY="29.0" prefHeight="63.0" prefWidth="121.0" text="Bai." textFill="IVORY">
+            <font>
+                <Font name="Clarendon BT Bold" size="44.0" />
+            </font>
+            <effect>
+                <Bloom threshold="0.31" />
+            </effect>
+        </Label>
+        <Button fx:id="Home" layoutX="1143.0" layoutY="8.0" mnemonicParsing="false" onAction="#handleHomeclick" opacity="0.92" style="-fx-background-color: transparent;" text="Home" textFill="IVORY">
+            <font>
+                <Font name="System Bold" size="25.0" />
+            </font>
+        </Button>
+        <Button fx:id="Help" layoutX="1255.0" layoutY="8.0" mnemonicParsing="false" onAction="#handleHelpclick" opacity="0.92" style="-fx-background-color: transparent;" text="Help" textFill="IVORY">
+            <font>
+                <Font name="System Bold" size="25.0" />
+            </font>
+        </Button>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="47.0" layoutY="114.0" prefHeight="116.0" prefWidth="1269.0" text="Welcome to Bai Library – Your Gateway to Knowledge, Anytime, AnywhereNestled in the digital heart of Japan, Bai Library is an innovative online platform dedicated to the pursuit of knowledge and the love of reading. As a modern digital library, Bai offers a rich selection of books, journals, articles, and multimedia resources, available at the click of a button to readers around the world. Whether you are a student, researcher, or simply someone passionate about literature, Bai Library is designed to meet your needs, bringing Japan’s spirit of innovation and tradition of learning into a single, seamless experience." textFill="WHITESMOKE" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+            <effect>
+                <Glow />
+            </effect>
+        </Label>
+        <Label layoutX="39.0" layoutY="195.0" prefHeight="71.0" prefWidth="388.0" text="A Library that Transcends Borders" textFill="#f0ead6">
+            <font>
+                <Font name="Calibri Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="39.0" layoutY="331.0" prefHeight="52.0" prefWidth="518.0" text="A Diverse Collection Tailored to Your Interests" textFill="#f0ead6">
+            <font>
+                <Font name="Calibri Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="39.0" layoutY="558.0" prefHeight="52.0" prefWidth="607.0" text="Join Bai Library Today – Unlock a World of Knowledge" textFill="#f0ead6">
+            <font>
+                <Font name="Calibri Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="36.0" layoutY="257.0" prefHeight="116.0" prefWidth="1269.0" text="Bai Library was founded with a mission: to make knowledge accessible to everyone, regardless of location. With the advancement of digital technology, our goal has been to create a virtual space that replicates the comfort and tranquility of a traditional library, while breaking down the physical barriers that often limit access to information. Although Bai is based in Japan, our digital platform is available globally, allowing readers from different cultures and backgrounds to explore the rich selection of resources we offer." textFill="WHITESMOKE" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+            <effect>
+                <Glow />
+            </effect>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="36.0" layoutY="373.0" prefHeight="211.0" prefWidth="1331.0" text="At Bai Library, our collection is as diverse as our readership. Our library offers a wide range of genres to explore, from classical Japanese literature to modern science and technology publications, global fiction, art, history, and philosophy. Here’s a glimpse of what you can find in Bai’s vast digital shelves:    Japanese Literature: Dive into the works of renowned Japanese authors, from the poetic verses of Basho to contemporary novels by Murakami. Whether you're exploring the ancient world of haiku or modern Japanese fiction, Bai Library provides a comprehensive look at Japan's literary heritage.    Global Collections: In addition to Japanese works, Bai offers an extensive selection of international books and articles. Explore Shakespeare’s plays, French existentialist philosophy, American novels, Chinese poetry, and more—all in one place.    Research Journals: For academics, researchers, and students, Bai offers access to a broad array of research journals and academic publications in fields like technology, medicine, environmental science, and the humanities. Our aim is to support the global research community by providing easy access to the latest studies and findings.    Audiobooks and Multimedia: For users who prefer a more interactive experience, Bai Library includes a selection of audiobooks, videos, and virtual lectures. Our multimedia resources offer a new way to learn, providing a refreshing alternative to traditional reading" textFill="WHITESMOKE" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+            <effect>
+                <Glow />
+            </effect>
+        </Label>
+        <Label alignment="TOP_LEFT" contentDisplay="TOP" layoutX="39.0" layoutY="605.0" prefHeight="116.0" prefWidth="1269.0" text="At Bai Library, we believe that access to knowledge and culture should be a right, not a privilege. Our mission is to make learning enjoyable, accessible, and meaningful for everyone. Join Bai Library today to become part of our growing community of readers, thinkers, and dreamers. Whether you’re looking to dive deep into research, expand your literary horizons, or simply find a good story, Bai Library is here to guide you on your journey.With a passion for literature and a commitment to accessibility, Bai Library is redefining what it means to be a library in the digital age. Join us and experience a world of knowledge, right at your fingertips." textFill="WHITESMOKE" wrapText="true">
+            <font>
+                <Font name="Calibri Bold Italic" size="17.0" />
+            </font>
+            <effect>
+                <Glow />
+            </effect>
+        </Label>
+    </children>
+</AnchorPane>
